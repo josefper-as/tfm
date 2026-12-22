@@ -1,0 +1,68 @@
+{
+  "regions": {
+    "North America": [
+      "AG", "AI", "AW", "BB", "BL", "BM", "BQ", "BS", "BZ", "CA", "CR", "CU",
+      "CW", "DM", "DO", "GD", "GL", "GP", "GT", "HN", "HT", "JM", "KN", "KY",
+      "LC", "MF", "MQ", "MS", "MX", "NI", "PA", "PM", "PR", "SV", "SX", "TC",
+      "TT", "US", "VC", "VG", "VI"
+    ],
+    "South America": [
+      "AR", "BO", "BR", "CL", "CO", "EC", "FK", "GF", "GY", "PE", "PY", "SR",
+      "UY", "VE"
+    ],
+    "Europe": [
+      "AD", "AL", "AT", "AX", "BA", "BE", "BG", "BY", "CH", "CY", "CZ", "DE",
+      "DK", "EE", "ES", "FI", "FO", "FR", "GB", "GG", "GI", "GR", "HR", "HU",
+      "IE", "IM", "IS", "IT", "JE", "LI", "LT", "LU", "LV", "MC", "MD", "ME",
+      "MK", "MT", "NL", "NO", "PL", "PT", "RO", "RS", "RU", "SE", "SI", "SJ",
+      "SK", "SM", "UA", "VA", "XK"
+    ],
+    "Middle East": [
+      "AE", "BH", "IL", "IQ", "IR", "JO", "KW", "LB", "OM", "PS", "QA", "SA",
+      "SY", "TR", "YE"
+    ],
+    "Africa": [
+      "AO", "BF", "BI", "BJ", "BW", "CD", "CF", "CG", "CI", "CM", "CV", "DJ",
+      "DZ", "EG", "EH", "ER", "ET", "GA", "GH", "GM", "GN", "GQ", "GW", "KE",
+      "KM", "LR", "LS", "LY", "MA", "MG", "ML", "MR", "MU", "MW", "MZ", "NA",
+      "NE", "NG", "RE", "RW", "SC", "SD", "SH", "SL", "SN", "SO", "SS", "ST",
+      "SZ", "TD", "TG", "TN", "TZ", "UG", "YT", "ZA", "ZM", "ZW"
+    ],
+    "Asia-Pacific": [
+      "AF", "AM", "AS", "AZ", "BD", "BN", "BT", "CK", "CN", "FJ", "FM", "GE",
+      "GU", "HK", "ID", "IN", "JP", "KG", "KH", "KI", "KP", "KR", "KZ", "LA",
+      "LK", "MH", "MM", "MN", "MO", "MP", "MV", "MY", "NC", "NF", "NP", "NR",
+      "NU", "PF", "PG", "PH", "PK", "PN", "PW", "SB", "SG", "TH", "TJ", "TK",
+      "TL", "TM", "TO", "TV", "TW", "UZ", "VN", "VU", "WF", "WS"
+    ],
+    "Australia": [
+      "AU"
+    ],
+    "New Zealand": [
+      "NZ"
+    ]
+  },
+  "country_name_aliases": {
+    "UNITED STATES": "US",
+    "UNITED STATES OF AMERICA": "US",
+    "USA": "US",
+    "UNITED KINGDOM": "GB",
+    "UK": "GB",
+    "SOUTH KOREA": "KR",
+    "NORTH KOREA": "KP",
+    "RUSSIA": "RU",
+    "CZECH REPUBLIC": "CZ",
+    "CZECHIA": "CZ",
+    "TURKEY": "TR",
+    "TÜRKIYE": "TR",
+    "UAE": "AE",
+    "UNITED ARAB EMIRATES": "AE",
+    "NEW ZEALAND": "NZ",
+    "AUSTRALIA": "AU",
+    "SPAIN": "ES",
+    "GERMANY": "DE",
+    "FRANCE": "FR",
+    "NETHERLANDS": "NL",
+    "THE NETHERLANDS": "NL"
+  }
+}

@@ -1,0 +1,161 @@
+===== INICIO DE PRUEBA =====
+2026-10-31T17:12:22Z
+ip-172-31-30-39
+               Local time: Sat 2026-10-31 17:12:22 UTC
+           Universal time: Sat 2026-10-31 17:12:22 UTC
+                 RTC time: Sat 2026-10-31 17:12:22
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1791sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-01T14:57:19Z
+ip-172-31-30-39
+               Local time: Sun 2026-11-01 14:57:19 UTC
+           Universal time: Sun 2026-11-01 14:57:19 UTC
+                 RTC time: Sun 2026-11-01 14:57:19
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1798sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-02T14:37:27Z
+ip-172-31-30-39
+               Local time: Mon 2026-11-02 14:37:27 UTC
+           Universal time: Mon 2026-11-02 14:37:27 UTC
+                 RTC time: Mon 2026-11-02 14:37:27
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1799sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-03T15:41:22Z
+ip-172-31-30-39
+               Local time: Tue 2026-11-03 15:41:22 UTC
+           Universal time: Tue 2026-11-03 15:41:22 UTC
+                 RTC time: Tue 2026-11-03 15:41:21
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1795sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-04T16:51:05Z
+ip-172-31-30-39
+               Local time: Wed 2026-11-04 16:51:05 UTC
+           Universal time: Wed 2026-11-04 16:51:05 UTC
+                 RTC time: Wed 2026-11-04 16:51:05
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1793sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-05T14:34:13Z
+ip-172-31-30-39
+               Local time: Thu 2026-11-05 14:34:13 UTC
+           Universal time: Thu 2026-11-05 14:34:13 UTC
+                 RTC time: Thu 2026-11-05 14:34:13
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1794sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+===== INICIO DE PRUEBA =====
+2026-11-06T16:45:40Z
+ip-172-31-30-39
+               Local time: Fri 2026-11-06 16:45:40 UTC
+           Universal time: Fri 2026-11-06 16:45:40 UTC
+                 RTC time: Fri 2026-11-06 16:45:39
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.30.39/20 metric 100 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92/128 fe80::57:efff:fe36:efe9/64 
+default via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.0.2 via 172.31.16.1 dev ens5 proto dhcp src 172.31.30.39 metric 100 
+172.31.16.0/20 dev ens5 proto kernel scope link src 172.31.30.39 metric 100 
+172.31.16.1 dev ens5 proto dhcp scope link src 172.31.30.39 metric 100 
+2600:1f1c:8f3:3200::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 2013244587 via fe80::57:d8ff:fe44:6089 dev ens5 proto ra metric 100 expires 1794sec pref medium
+===== IPv4 PUBLICA =====
+18.145.252.188
+===== IPv6 PUBLICA =====
+2600:1f1c:8f3:32fa:358c:f034:35ad:7a92

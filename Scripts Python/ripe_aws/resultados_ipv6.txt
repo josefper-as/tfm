@@ -1,0 +1,194 @@
+INFORME DE RESULTADOS - IPv6
+========================================================================
+
+========================================================================
+INSTANCIA: ESPAÑA | FAMILIA: IPv6
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 29
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 26/29 (89.66 %)
+  Día 2: 26/29 (89.66 %)
+  Día 3: 27/29 (93.10 %)
+  Día 4: 26/29 (89.66 %)
+  Día 5: 27/29 (93.10 %)
+  Día 6: 27/29 (93.10 %)
+  Día 7: 27/29 (93.10 %)
+
+  Media diaria: 91.63 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 2: 6/83 paquetes perdidos (7.23 %); recibidos: 77
+  Día 3: 6/87 paquetes perdidos (6.90 %); recibidos: 81
+  Día 4: 10/87 paquetes perdidos (11.49 %); recibidos: 77
+  Día 5: 6/87 paquetes perdidos (6.90 %); recibidos: 81
+  Día 6: 6/87 paquetes perdidos (6.90 %); recibidos: 81
+  Día 7: 6/87 paquetes perdidos (6.90 %); recibidos: 81
+  Media diaria de pérdida: 7.64 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 1.68 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 27
+  Probes utilizadas en el cálculo: 27
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 2a05:d011:34f:a560:27ff:8f85:9b2f:483c
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: ALEMANIA | FAMILIA: IPv6
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 28
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 26/28 (92.86 %)
+  Día 2: 26/28 (92.86 %)
+  Día 3: 26/28 (92.86 %)
+  Día 4: 26/28 (92.86 %)
+  Día 5: 26/28 (92.86 %)
+  Día 6: 26/28 (92.86 %)
+  Día 7: 26/28 (92.86 %)
+
+  Media diaria: 92.86 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 7/84 paquetes perdidos (8.33 %); recibidos: 77
+  Día 2: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 3: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 4: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 5: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 6: 7/84 paquetes perdidos (8.33 %); recibidos: 77
+  Día 7: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Media diaria de pérdida: 7.48 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 1.03 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 26
+  Probes utilizadas en el cálculo: 26
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 2a05:d014:15ef:93d2:e271:d65:d019:567a
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: AMÉRICA | FAMILIA: IPv6
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 28
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 26/28 (92.86 %)
+  Día 2: 26/28 (92.86 %)
+  Día 3: 26/28 (92.86 %)
+  Día 4: 26/28 (92.86 %)
+  Día 5: 26/28 (92.86 %)
+  Día 6: 26/28 (92.86 %)
+  Día 7: 26/28 (92.86 %)
+
+  Media diaria: 92.86 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 2: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 3: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 4: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 5: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 6: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 7: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Media diaria de pérdida: 7.14 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 0.56 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 26
+  Probes utilizadas en el cálculo: 26
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 2600:1f1c:8f3:32fa:358c:f034:35ad:7a92
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: NUEVA ZELANDA | FAMILIA: IPv6
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 28
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 26/28 (92.86 %)
+  Día 2: 26/28 (92.86 %)
+  Día 3: 26/28 (92.86 %)
+  Día 4: 26/28 (92.86 %)
+  Día 5: 26/28 (92.86 %)
+  Día 6: 26/28 (92.86 %)
+  Día 7: 26/28 (92.86 %)
+
+  Media diaria: 92.86 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 7/84 paquetes perdidos (8.33 %); recibidos: 77
+  Día 2: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 3: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 4: 6/83 paquetes perdidos (7.23 %); recibidos: 77
+  Día 5: 6/84 paquetes perdidos (7.14 %); recibidos: 78
+  Día 6: 6/83 paquetes perdidos (7.23 %); recibidos: 77
+  Día 7: 6/83 paquetes perdidos (7.23 %); recibidos: 77
+  Media diaria de pérdida: 7.35 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 1.76 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 26
+  Probes utilizadas en el cálculo: 26
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 2406:da12:8874:f8d8:29a7:1802:af3f:fb53
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+

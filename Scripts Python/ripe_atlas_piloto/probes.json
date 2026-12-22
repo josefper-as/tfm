@@ -1,0 +1,4506 @@
+{
+ "results": [
+  {
+   "address_v4": "92.130.133.203",
+   "address_v6": "2a01:cb22:237:ee00:220:4aff:fee0:234e",
+   "asn_v4": 3215,
+   "asn_v6": 3215,
+   "country_code": "RE",
+   "description": "Bagasse et DSL (Reunicable.re)",
+   "firmware_version": 4790,
+   "first_connected": 1321610722,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.3805,
+     -21.2615
+    ]
+   },
+   "id": 2062,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "92.130.0.0/16",
+   "prefix_v6": "2a01:cb22::/36",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T14:42:24Z"
+   },
+   "status_since": 1793889744,
+   "tags": [
+    {
+     "name": "DSL",
+     "slug": "dsl"
+    },
+    {
+     "name": "system: V2",
+     "slug": "system-v2"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 435095086,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "27.94.196.126",
+   "address_v6": "fd06:bdff:cf8:741e:280:a3ff:fe91:442d",
+   "asn_v4": 2516,
+   "asn_v6": null,
+   "country_code": "JP",
+   "description": "nakacya",
+   "firmware_version": 4790,
+   "first_connected": 1354547983,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.8395,
+     35.6875
+    ]
+   },
+   "id": 3450,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "27.94.0.0/16",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-12T08:22:00Z"
+   },
+   "status_since": 1791793320,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "system: V2",
+     "slug": "system-v2"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 ULA",
+     "slug": "system-ipv6-ula"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v6-ping-fail",
+     "slug": "system-v6-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v6-traceroute-fail",
+     "slug": "system-v6-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: v6-dns-fail",
+     "slug": "system-v6-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 281966224,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "62.50.171.162",
+   "address_v6": "2a02:1660:4000:2a:7e82:326f:1302:fb55",
+   "asn_v4": 35132,
+   "asn_v6": 35132,
+   "country_code": "NO",
+   "description": "Enivest AS",
+   "firmware_version": 5130,
+   "first_connected": 1674037519,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.8505,
+     61.4475
+    ]
+   },
+   "id": 7171,
+   "is_anchor": true,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "62.50.160.0/19",
+   "prefix_v6": "2a02:1660::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:54:31Z"
+   },
+   "status_since": 1791291271,
+   "tags": [
+    {
+     "name": "system: Anchor",
+     "slug": "system-anchor"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Virtual",
+     "slug": "system-virtual"
+    }
+   ],
+   "total_uptime": 108454651,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "103.167.250.30",
+   "address_v6": "2001:df6:c480::30",
+   "asn_v4": 38254,
+   "asn_v6": 38254,
+   "country_code": "TW",
+   "description": "Internet Technology Laboratory",
+   "firmware_version": 5130,
+   "first_connected": 1742082793,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     120.2815,
+     23.0985
+    ]
+   },
+   "id": 7492,
+   "is_anchor": true,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "103.167.250.0/24",
+   "prefix_v6": "2001:df6:c480::/48",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:52:09Z"
+   },
+   "status_since": 1791291129,
+   "tags": [
+    {
+     "name": "system: Anchor",
+     "slug": "system-anchor"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Virtual",
+     "slug": "system-virtual"
+    }
+   ],
+   "total_uptime": 51344174,
+   "type": "Probe"
+  },
+  {
+   "address_v4": null,
+   "address_v6": null,
+   "asn_v4": 701,
+   "asn_v6": 701,
+   "country_code": "US",
+   "description": "Verizon FiOS Connection",
+   "firmware_version": 5080,
+   "first_connected": 1369172857,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -77.0715,
+     38.9005
+    ]
+   },
+   "id": 10727,
+   "is_anchor": false,
+   "is_public": false,
+   "last_connected": 1794153312,
+   "prefix_v4": "108.48.0.0/13",
+   "prefix_v6": "2600:4040:2000::/36",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:42:34Z"
+   },
+   "status_since": 1791290554,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 271799671,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "76.69.208.104",
+   "address_v6": "2001:470:8bd5:0:a2f3:c1ff:fec4:398e",
+   "asn_v4": 577,
+   "asn_v6": 6939,
+   "country_code": "CA",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1369055119,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.2285,
+     45.3085
+    ]
+   },
+   "id": 10982,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "76.69.0.0/16",
+   "prefix_v6": "2001:470::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T18:51:31Z"
+   },
+   "status_since": 1793904691,
+   "tags": [
+    {
+     "name": "Cable",
+     "slug": "cable"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "IPv6 Tunnel",
+     "slug": "ipv6-tunnel"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "ADSL",
+     "slug": "adsl"
+    },
+    {
+     "name": "HE",
+     "slug": "he"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 409512132,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "91.12.101.195",
+   "address_v6": null,
+   "asn_v4": 3320,
+   "asn_v6": null,
+   "country_code": "DE",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1394390694,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     11.6095,
+     48.1215
+    ]
+   },
+   "id": 11059,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "91.0.0.0/10",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-30T01:05:46Z"
+   },
+   "status_since": 1793322346,
+   "tags": [
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 360761721,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "95.141.160.66",
+   "address_v6": null,
+   "asn_v4": 198736,
+   "asn_v6": null,
+   "country_code": "GB",
+   "description": null,
+   "firmware_version": 5080,
+   "first_connected": 1548844238,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3095,
+     51.3885
+    ]
+   },
+   "id": 11173,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "95.141.160.0/20",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:49:11Z"
+   },
+   "status_since": 1791290951,
+   "tags": [
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 221619893,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "130.62.11.209",
+   "address_v6": "2409:11:ada0:6600:fa1a:67ff:fe4d:7f82",
+   "asn_v4": 55391,
+   "asn_v6": 55391,
+   "country_code": "JP",
+   "description": null,
+   "firmware_version": 5080,
+   "first_connected": 1379432689,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.9815,
+     35.6915
+    ]
+   },
+   "id": 12199,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "130.62.0.0/17",
+   "prefix_v6": "2409:10::/28",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-09T06:37:46Z"
+   },
+   "status_since": 1791527866,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 406881342,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "5.39.184.9",
+   "address_v6": "2a02:f640::a2f3:c1ff:fec4:3c38",
+   "asn_v4": 58291,
+   "asn_v6": 58291,
+   "country_code": "NL",
+   "description": "ColoCenter datacenters",
+   "firmware_version": 5080,
+   "first_connected": 1382709606,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.4985,
+     52.0315
+    ]
+   },
+   "id": 13428,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "5.39.184.0/21",
+   "prefix_v6": "2a02:f640::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:47:33Z"
+   },
+   "status_since": 1791290853,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Doesn't Work",
+     "slug": "system-ipv6-doesnt-work"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 255230714,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "178.23.77.20",
+   "address_v6": null,
+   "asn_v4": 50919,
+   "asn_v6": null,
+   "country_code": "GR",
+   "description": null,
+   "firmware_version": 5080,
+   "first_connected": 1384871772,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.9475,
+     40.6875
+    ]
+   },
+   "id": 13610,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "178.23.72.0/21",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:51:48Z"
+   },
+   "status_since": 1791291108,
+   "tags": [
+    {
+     "name": "No NAT",
+     "slug": "no-nat"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 350058304,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "109.193.134.16",
+   "address_v6": "2a02:8071:60e1:c563:6666:b3ff:feb0:dd44",
+   "asn_v4": 3209,
+   "asn_v6": 3209,
+   "country_code": "DE",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1391015003,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     7.5515,
+     51.4995
+    ]
+   },
+   "id": 14294,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "109.193.0.0/16",
+   "prefix_v6": "2a02:8071::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-08T11:07:18Z"
+   },
+   "status_since": 1794136038,
+   "tags": [
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "DOCSIS3",
+     "slug": "docsis3"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: DNS problem suspected",
+     "slug": "system-dns-problem-suspected"
+    },
+    {
+     "name": "system: unstable-connection",
+     "slug": "system-unstable-connection"
+    }
+   ],
+   "total_uptime": 336330772,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "69.181.238.179",
+   "address_v6": "2601:647:4100:291e:6666:b3ff:fed1:2fd4",
+   "asn_v4": 7922,
+   "asn_v6": 7922,
+   "country_code": "US",
+   "description": "Will's House",
+   "firmware_version": 5080,
+   "first_connected": 1400686389,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.0385,
+     37.2595
+    ]
+   },
+   "id": 16785,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "69.180.0.0/15",
+   "prefix_v6": "2601::/20",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-01T09:58:14Z"
+   },
+   "status_since": 1793527094,
+   "tags": [
+    {
+     "name": "Cable",
+     "slug": "cable"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "Comcast",
+     "slug": "comcast"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "probe v3",
+     "slug": "probe-v3"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 374406911,
+   "type": "Probe"
+  },
+  {
+   "address_v4": null,
+   "address_v6": null,
+   "asn_v4": 50821,
+   "asn_v6": 50821,
+   "country_code": "SE",
+   "description": "Hugo",
+   "firmware_version": 5080,
+   "first_connected": 1400087886,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.0695,
+     59.3175
+    ]
+   },
+   "id": 17441,
+   "is_anchor": false,
+   "is_public": false,
+   "last_connected": 1794153312,
+   "prefix_v4": "89.255.224.0/20",
+   "prefix_v6": "2001:1ba8::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:51:49Z"
+   },
+   "status_since": 1791291109,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 146254418,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "198.255.173.96",
+   "address_v6": "2603:7081:7906:7e00:eade:27ff:fec9:6e78",
+   "asn_v4": 11351,
+   "asn_v6": 11351,
+   "country_code": "US",
+   "description": "ATAK-DEV-ATLAS-LAN",
+   "firmware_version": 5080,
+   "first_connected": 1457791814,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -75.9105,
+     43.9685
+    ]
+   },
+   "id": 26143,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "198.255.128.0/17",
+   "prefix_v6": "2603:7080::/28",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-14T19:38:11Z"
+   },
+   "status_since": 1792006691,
+   "tags": [
+    {
+     "name": "Cable",
+     "slug": "cable"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "Hackerspace",
+     "slug": "hackerspace"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "UPS",
+     "slug": "ups"
+    },
+    {
+     "name": "Wi-Fi",
+     "slug": "wi-fi"
+    },
+    {
+     "name": "Homelab",
+     "slug": "homelab"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "Spectrum",
+     "slug": "spectrum"
+    },
+    {
+     "name": "Not-In-DMZ",
+     "slug": "not-in-dmz"
+    }
+   ],
+   "total_uptime": 182215961,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "213.161.172.137",
+   "address_v6": "2001:4b80:110e:9bcc:a62b:b0ff:fef1:5920",
+   "asn_v4": 206557,
+   "asn_v6": 206557,
+   "country_code": "NO",
+   "description": "First probe in Hammerfest",
+   "firmware_version": 5080,
+   "first_connected": 1497597525,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     23.6815,
+     70.6595
+    ]
+   },
+   "id": 30485,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "213.161.160.0/19",
+   "prefix_v6": "2001:4b80::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-02T10:02:17Z"
+   },
+   "status_since": 1793613737,
+   "tags": [
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 181684869,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "114.23.252.155",
+   "address_v6": "2406:1e00:b910:d901:a62b:b0ff:fef1:4bc6",
+   "asn_v4": 56030,
+   "asn_v6": 56030,
+   "country_code": "NZ",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1485413971,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     174.7185,
+     -36.7885
+    ]
+   },
+   "id": 31228,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "114.23.0.0/16",
+   "prefix_v6": "2406:1e00::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-07T18:59:49Z"
+   },
+   "status_since": 1794077989,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 299010120,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "82.66.224.101",
+   "address_v6": null,
+   "asn_v4": 12322,
+   "asn_v6": null,
+   "country_code": "FR",
+   "description": "Paris appartement",
+   "firmware_version": 5080,
+   "first_connected": 1484814575,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3905,
+     48.8615
+    ]
+   },
+   "id": 31879,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "82.64.0.0/14",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-28T02:05:55Z"
+   },
+   "status_since": 1793153155,
+   "tags": [
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    }
+   ],
+   "total_uptime": 302244290,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "62.204.164.163",
+   "address_v6": "2a02:f90:ef00:a300:1ad6:c7ff:fef2:e78e",
+   "asn_v4": 12886,
+   "asn_v6": 12886,
+   "country_code": "DE",
+   "description": "Cryptostube",
+   "firmware_version": 5080,
+   "first_connected": 1506377433,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.7585,
+     48.1775
+    ]
+   },
+   "id": 32120,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "62.204.160.0/19",
+   "prefix_v6": "2a02:f90::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-24T20:58:29Z"
+   },
+   "status_since": 1792875509,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "system: V3",
+     "slug": "system-v3"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Flash drive filesystem corrupted",
+     "slug": "system-flash-drive-filesystem-corrupted"
+    }
+   ],
+   "total_uptime": 251456830,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "195.225.132.20",
+   "address_v6": "2a00:6480:8748:ace:1:a1ff:feb7:408b",
+   "asn_v4": 29018,
+   "asn_v6": 29018,
+   "country_code": "DE",
+   "description": "trivago Hotel-Relations",
+   "firmware_version": 5080,
+   "first_connected": 1553180840,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     6.7385,
+     51.2375
+    ]
+   },
+   "id": 51130,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "195.225.132.0/24",
+   "prefix_v6": "2a00:6480:8748::/48",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T19:36:14Z"
+   },
+   "status_since": 1793907374,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V4",
+     "slug": "system-v4"
+    }
+   ],
+   "total_uptime": 238250138,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "169.150.138.8",
+   "address_v6": "2603:a040:1780:12:1:f5ff:fe71:bd9",
+   "asn_v4": 395662,
+   "asn_v6": 395662,
+   "country_code": "US",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1566695864,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -94.0125,
+     35.9975
+    ]
+   },
+   "id": 51301,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "169.150.136.0/21",
+   "prefix_v6": "2603:a000::/24",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-04T21:15:17Z"
+   },
+   "status_since": 1793826917,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V4",
+     "slug": "system-v4"
+    }
+   ],
+   "total_uptime": 204640910,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "213.246.217.247",
+   "address_v6": "2001:920:4009:dd:1:44ff:fe2f:369d",
+   "asn_v4": 8220,
+   "asn_v6": 8220,
+   "country_code": "BE",
+   "description": "MSF Supply v4, Colt, 300/300",
+   "firmware_version": 5080,
+   "first_connected": 1607691908,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3875,
+     50.8875
+    ]
+   },
+   "id": 52501,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "213.246.192.0/18",
+   "prefix_v6": "2001:920::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-07T09:43:03Z"
+   },
+   "status_since": 1794044583,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Office",
+     "slug": "office"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V4",
+     "slug": "system-v4"
+    }
+   ],
+   "total_uptime": 181063096,
+   "type": "Probe"
+  },
+  {
+   "address_v4": null,
+   "address_v6": null,
+   "asn_v4": 12119,
+   "asn_v6": null,
+   "country_code": "US",
+   "description": "Home",
+   "firmware_version": 5080,
+   "first_connected": 1581631248,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -90.6705,
+     38.7885
+    ]
+   },
+   "id": 55343,
+   "is_anchor": false,
+   "is_public": false,
+   "last_connected": 1794153312,
+   "prefix_v4": "140.177.88.0/21",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:50:18Z"
+   },
+   "status_since": 1791291018,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V4",
+     "slug": "system-v4"
+    }
+   ],
+   "total_uptime": 211466520,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "73.142.14.51",
+   "address_v6": null,
+   "asn_v4": 7922,
+   "asn_v6": null,
+   "country_code": "US",
+   "description": "backhaushold.com",
+   "firmware_version": 5080,
+   "first_connected": 1575387205,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.1305,
+     41.2915
+    ]
+   },
+   "id": 55748,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "73.0.0.0/8",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-17T13:18:20Z"
+   },
+   "status_since": 1792243100,
+   "tags": [
+    {
+     "name": "Cable",
+     "slug": "cable"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "Comcast",
+     "slug": "comcast"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "DOCSIS3",
+     "slug": "docsis3"
+    },
+    {
+     "name": "Homelab",
+     "slug": "homelab"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "DOCSIS 3.1",
+     "slug": "docsis-31"
+    },
+    {
+     "name": "system: V4",
+     "slug": "system-v4"
+    },
+    {
+     "name": "Xfinity",
+     "slug": "xfinity"
+    }
+   ],
+   "total_uptime": 217388195,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "82.66.210.239",
+   "address_v6": "2a01:e0a:fe6:f60:da58:d7ff:fe03:8d0",
+   "asn_v4": 12322,
+   "asn_v6": 12322,
+   "country_code": "FR",
+   "description": "Bertrand",
+   "firmware_version": 5080,
+   "first_connected": 1680192289,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.2295,
+     48.9995
+    ]
+   },
+   "id": 60144,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "82.64.0.0/14",
+   "prefix_v6": "2a01:e0a:fe0::/45",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-28T01:17:24Z"
+   },
+   "status_since": 1793150244,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "FTTH",
+     "slug": "ftth"
+    },
+    {
+     "name": "Free",
+     "slug": "free"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V5",
+     "slug": "system-v5"
+    }
+   ],
+   "total_uptime": 110120695,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "180.233.142.1",
+   "address_v6": null,
+   "asn_v4": 24284,
+   "asn_v6": null,
+   "country_code": "JP",
+   "description": null,
+   "firmware_version": 5080,
+   "first_connected": 1751943345,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     139.6905,
+     35.6885
+    ]
+   },
+   "id": 64863,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "180.233.142.0/24",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:46:25Z"
+   },
+   "status_since": 1791290785,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: Auto GEOIP country",
+     "slug": "system-auto-geoip-country"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: V5",
+     "slug": "system-v5"
+    }
+   ],
+   "total_uptime": 42192779,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "79.112.10.246",
+   "address_v6": "fde1:e651:88c1::1",
+   "asn_v4": 57269,
+   "asn_v6": null,
+   "country_code": "ES",
+   "description": "Turris Omnia, Barcelona",
+   "firmware_version": 5080,
+   "first_connected": 1657291953,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.1315,
+     41.3815
+    ]
+   },
+   "id": 1004488,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1793644993,
+   "prefix_v4": "79.112.0.0/15",
+   "prefix_v6": null,
+   "status": {
+    "id": 2,
+    "name": "Disconnected",
+    "since": "2026-11-02T18:43:13Z"
+   },
+   "status_since": 1793644993,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "Double-NAT",
+     "slug": "double-nat"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 ULA",
+     "slug": "system-ipv6-ula"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "Digi",
+     "slug": "digi"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "Turris Omnia",
+     "slug": "turris-omnia"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 134588266,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "193.165.0.246",
+   "address_v6": null,
+   "asn_v4": 30764,
+   "asn_v6": null,
+   "country_code": "CZ",
+   "description": "",
+   "firmware_version": 5130,
+   "first_connected": 1669641876,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.3095,
+     50.0275
+    ]
+   },
+   "id": 1005041,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "193.165.0.0/24",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T19:58:33Z"
+   },
+   "status_since": 1793908713,
+   "tags": [
+    {
+     "name": "Cable",
+     "slug": "cable"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "Turris Omnia",
+     "slug": "turris-omnia"
+    },
+    {
+     "name": "OpenWrt",
+     "slug": "openwrt-3"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 124232957,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "178.21.171.124",
+   "address_v6": null,
+   "asn_v4": 199081,
+   "asn_v6": null,
+   "country_code": "GR",
+   "description": null,
+   "firmware_version": 5080,
+   "first_connected": 1701540659,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     22.9415,
+     40.6385
+    ]
+   },
+   "id": 1006892,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "178.21.171.0/24",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T19:58:49Z"
+   },
+   "status_since": 1793908729,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 92537745,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "141.224.224.126",
+   "address_v6": "fd8d:69d2:eb0::2",
+   "asn_v4": 15435,
+   "asn_v6": null,
+   "country_code": "NL",
+   "description": "NL PTG - DELTA Fiber Nederland - mypro.be/1008022",
+   "firmware_version": 5130,
+   "first_connected": 1713694408,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.3985,
+     51.8485
+    ]
+   },
+   "id": 1008022,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "141.224.192.0/18",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-08T11:31:12Z"
+   },
+   "status_since": 1794137472,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Doesn't Work",
+     "slug": "system-ipv6-doesnt-work"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 ULA",
+     "slug": "system-ipv6-ula"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "Docker",
+     "slug": "docker"
+    },
+    {
+     "name": "Delta",
+     "slug": "delta-2"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: unstable-connection",
+     "slug": "system-unstable-connection"
+    }
+   ],
+   "total_uptime": 64853164,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "86.93.219.240",
+   "address_v6": "2a02:a474:dee:1:ca7f:54ff:fee3:f3f0",
+   "asn_v4": 1136,
+   "asn_v6": 1136,
+   "country_code": "NL",
+   "description": "",
+   "firmware_version": 5080,
+   "first_connected": 1719087353,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     5.3285,
+     52.4005
+    ]
+   },
+   "id": 1008427,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "86.92.0.0/14",
+   "prefix_v6": "2a02:a400::/25",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:54:16Z"
+   },
+   "status_since": 1791291256,
+   "tags": [
+    {
+     "name": "Home",
+     "slug": "home"
+    },
+    {
+     "name": "FTTH",
+     "slug": "ftth"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "KPN",
+     "slug": "kpn"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "OpenWrt",
+     "slug": "openwrt-3"
+    },
+    {
+     "name": "AON",
+     "slug": "aon"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 73351587,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "185.93.131.235",
+   "address_v6": null,
+   "asn_v4": 35353,
+   "asn_v6": null,
+   "country_code": "FR",
+   "description": null,
+   "firmware_version": 5130,
+   "first_connected": 1719741033,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     2.3715,
+     48.9105
+    ]
+   },
+   "id": 1008487,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "185.93.128.0/22",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-17T18:50:38Z"
+   },
+   "status_since": 1792263038,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 58553220,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "138.48.246.19",
+   "address_v6": "2001:6a8:3840:cafe:f21f:afff:fedf:e0f",
+   "asn_v4": 2611,
+   "asn_v6": 2611,
+   "country_code": "BE",
+   "description": "Snowwhite@UNamur",
+   "firmware_version": 5130,
+   "first_connected": 1731424960,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.8595,
+     50.4705
+    ]
+   },
+   "id": 1009456,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "138.48.0.0/16",
+   "prefix_v6": "2001:6a8::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-04T09:15:06Z"
+   },
+   "status_since": 1793783706,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Academic",
+     "slug": "academic"
+    },
+    {
+     "name": "No NAT",
+     "slug": "no-nat"
+    },
+    {
+     "name": "Native IPv6",
+     "slug": "native-ipv6"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "Native IPv4",
+     "slug": "native-ipv4"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "Docker",
+     "slug": "docker"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 61892193,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "90.155.12.9",
+   "address_v6": "2001:8b0:1827:ef43::9:1",
+   "asn_v4": 20712,
+   "asn_v6": 20712,
+   "country_code": "GB",
+   "description": "",
+   "firmware_version": 5130,
+   "first_connected": 1737810866,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.1095,
+     52.5905
+    ]
+   },
+   "id": 1010067,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "90.155.0.0/18",
+   "prefix_v6": "2001:8b0::/34",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-11T13:59:49Z"
+   },
+   "status_since": 1791727189,
+   "tags": [
+    {
+     "name": "Fibre",
+     "slug": "fibre"
+    },
+    {
+     "name": "Office",
+     "slug": "office"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "FTTH",
+     "slug": "ftth"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "GPON",
+     "slug": "gpon"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "PPPoE",
+     "slug": "pppoe"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "Docker",
+     "slug": "docker"
+    },
+    {
+     "name": "Raspberry Pi",
+     "slug": "raspberry-pi"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 56169637,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "167.88.3.212",
+   "address_v6": "2a0b:4e07:8:1::986",
+   "asn_v4": 20278,
+   "asn_v6": 214022,
+   "country_code": "US",
+   "description": null,
+   "firmware_version": 5110,
+   "first_connected": 1743691855,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.0005,
+     39.9605
+    ]
+   },
+   "id": 1010647,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "167.88.0.0/20",
+   "prefix_v6": "2a0b:4e07:8::/48",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-31T01:07:28Z"
+   },
+   "status_since": 1793408848,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 43098507,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "31.58.214.31",
+   "address_v6": "2001:1b40:5700:9e4f::1",
+   "asn_v4": 20860,
+   "asn_v6": 20860,
+   "country_code": "GB",
+   "description": "Maidenhead, United Kingdom 🇬🇧",
+   "firmware_version": 5130,
+   "first_connected": 1745602557,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -0.7285,
+     51.5205
+    ]
+   },
+   "id": 1010986,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "31.58.214.0/24",
+   "prefix_v6": "2001:1b40::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-30T09:39:32Z"
+   },
+   "status_since": 1793353172,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "zgato",
+     "slug": "zgato"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 40305055,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "194.36.188.117",
+   "address_v6": "2a04:dd01:6:5a::a",
+   "asn_v4": 60117,
+   "asn_v6": 60117,
+   "country_code": "NL",
+   "description": "Amsterdam, Netherlands 🇳🇱",
+   "firmware_version": 5130,
+   "first_connected": 1746166882,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.9005,
+     52.3805
+    ]
+   },
+   "id": 1011076,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "194.36.188.0/24",
+   "prefix_v6": "2a04:dd01::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-04T09:29:44Z"
+   },
+   "status_since": 1793784584,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: Auto GEOIP country",
+     "slug": "system-auto-geoip-country"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "zgato",
+     "slug": "zgato"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 46782144,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "173.77.65.160",
+   "address_v6": "2600:4041:52d4:9b00:be24:11ff:fefa:8e48",
+   "asn_v4": 701,
+   "asn_v6": 701,
+   "country_code": "US",
+   "description": null,
+   "firmware_version": 5130,
+   "first_connected": 1753390020,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -73.9385,
+     40.8475
+    ]
+   },
+   "id": 1011890,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "173.77.0.0/16",
+   "prefix_v6": "2600:4041:5000::/36",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-08T05:33:43Z"
+   },
+   "status_since": 1794116023,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 40740844,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "81.250.144.228",
+   "address_v6": "2a01:cb05:913e:3900:be24:11ff:fe90:3517",
+   "asn_v4": 3215,
+   "asn_v6": 3215,
+   "country_code": "FR",
+   "description": "RipeAtlas-2",
+   "firmware_version": 5130,
+   "first_connected": 1756206797,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.5425,
+     47.2095
+    ]
+   },
+   "id": 1012215,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "81.250.128.0/17",
+   "prefix_v6": "2a01:cb04::/30",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T09:56:27Z"
+   },
+   "status_since": 1793872587,
+   "tags": [
+    {
+     "name": "NAT",
+     "slug": "nat"
+    },
+    {
+     "name": "dual-stack",
+     "slug": "dual-stack"
+    },
+    {
+     "name": "IPv4",
+     "slug": "ipv4"
+    },
+    {
+     "name": "IPv6",
+     "slug": "ipv6"
+    },
+    {
+     "name": "FTTH",
+     "slug": "ftth"
+    },
+    {
+     "name": "Orange",
+     "slug": "orange"
+    },
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 37360230,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "162.222.220.2",
+   "address_v6": null,
+   "asn_v4": 53256,
+   "asn_v6": null,
+   "country_code": "US",
+   "description": null,
+   "firmware_version": 5130,
+   "first_connected": 1757522961,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -86.5215,
+     40.5515
+    ]
+   },
+   "id": 1012438,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "162.222.220.0/22",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:46:57Z"
+   },
+   "status_since": 1791290817,
+   "tags": [
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 36611350,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "209.19.161.22",
+   "address_v6": null,
+   "asn_v4": 14230,
+   "asn_v6": null,
+   "country_code": "US",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1757525652,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -116.1995,
+     43.6215
+    ]
+   },
+   "id": 1012579,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "209.19.128.0/18",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:45:45Z"
+   },
+   "status_since": 1791290745,
+   "tags": [
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 36607614,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "5.180.253.25",
+   "address_v6": "2a0e:6a80:3:327::",
+   "asn_v4": 44486,
+   "asn_v6": 44486,
+   "country_code": "DE",
+   "description": "Frankfurt am Main, Germany 🇩🇪",
+   "firmware_version": 5130,
+   "first_connected": 1759687088,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.6815,
+     50.1185
+    ]
+   },
+   "id": 1012992,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "5.180.252.0/23",
+   "prefix_v6": "2a0e:6a80::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T13:39:58Z"
+   },
+   "status_since": 1791293998,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "zgato",
+     "slug": "zgato"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 34454864,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "185.187.175.255",
+   "address_v6": null,
+   "asn_v4": 59919,
+   "asn_v6": null,
+   "country_code": "IT",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1765962873,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     10.1415,
+     44.0285
+    ]
+   },
+   "id": 1013793,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "185.187.172.0/22",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:56:26Z"
+   },
+   "status_since": 1791291386,
+   "tags": [
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 28086927,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "185.55.212.14",
+   "address_v6": null,
+   "asn_v4": 205891,
+   "asn_v6": null,
+   "country_code": "IT",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1767136553,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.6785,
+     40.2115
+    ]
+   },
+   "id": 1013928,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "185.55.212.0/22",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:45:28Z"
+   },
+   "status_since": 1791290728,
+   "tags": [
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 24746347,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "95.131.202.112",
+   "address_v6": "2a05:5502::a023:b30:303:0",
+   "asn_v4": 34689,
+   "asn_v6": 34689,
+   "country_code": "SK",
+   "description": null,
+   "firmware_version": 5130,
+   "first_connected": 1772280538,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1605,
+     48.1575
+    ]
+   },
+   "id": 1014670,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "95.131.202.0/24",
+   "prefix_v6": "2a05:5502::/32",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-04T16:11:35Z"
+   },
+   "status_since": 1793808695,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: IPv6 Stable 90d",
+     "slug": "system-ipv6-stable-90d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 21867777,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "170.64.156.220",
+   "address_v6": null,
+   "asn_v4": 14061,
+   "asn_v6": null,
+   "country_code": "AU",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1775546622,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     151.1875,
+     -33.8995
+    ]
+   },
+   "id": 1015217,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "170.64.128.0/18",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-01T10:04:21Z"
+   },
+   "status_since": 1793527461,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 90d",
+     "slug": "system-ipv4-stable-90d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 18604461,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "216.25.96.1",
+   "address_v6": null,
+   "asn_v4": 399673,
+   "asn_v6": null,
+   "country_code": "US",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1775802296,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -83.5395,
+     33.0175
+    ]
+   },
+   "id": 1015270,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "216.25.96.0/20",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T13:04:38Z"
+   },
+   "status_since": 1791291878,
+   "tags": [
+    {
+     "name": "system: Auto GEOIP city",
+     "slug": "system-auto-geoip-city"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: v4-ping-fail",
+     "slug": "system-v4-ping-fail"
+    },
+    {
+     "name": "system: v4-traceroute-fail",
+     "slug": "system-v4-traceroute-fail"
+    },
+    {
+     "name": "system: v4-dns-fail",
+     "slug": "system-v4-dns-fail"
+    },
+    {
+     "name": "system: does-not-report",
+     "slug": "system-does-not-report"
+    }
+   ],
+   "total_uptime": 17837326,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "95.99.96.212",
+   "address_v6": null,
+   "asn_v4": 50266,
+   "asn_v6": null,
+   "country_code": "NL",
+   "description": "Zoetermeer NL, 1000/1000 Mbps Odido FTTH, IPv4",
+   "firmware_version": 5130,
+   "first_connected": 1783437099,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     4.5375,
+     52.0585
+    ]
+   },
+   "id": 1016512,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "95.99.0.0/16",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-08T11:57:35Z"
+   },
+   "status_since": 1794139055,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    },
+    {
+     "name": "system: unstable-connection",
+     "slug": "system-unstable-connection"
+    }
+   ],
+   "total_uptime": 10714430,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "212.10.121.58",
+   "address_v6": "2a13:8a02:437d:4301:20c9:9ff:fedf:927b",
+   "asn_v4": 39642,
+   "asn_v6": 213320,
+   "country_code": "DK",
+   "description": null,
+   "firmware_version": 5130,
+   "first_connected": 1784116542,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.1185,
+     56.1185
+    ]
+   },
+   "id": 1016623,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "212.10.0.0/16",
+   "prefix_v6": "2a13:8a00::/29",
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-11-05T15:29:52Z"
+   },
+   "status_since": 1793892592,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv6 Works",
+     "slug": "system-ipv6-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv6 Capable",
+     "slug": "system-ipv6-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv6 Stable 30d",
+     "slug": "system-ipv6-stable-30d"
+    },
+    {
+     "name": "system: IPv6 Stable 1d",
+     "slug": "system-ipv6-stable-1d"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 10023360,
+   "type": "Probe"
+  },
+  {
+   "address_v4": "95.217.246.249",
+   "address_v6": null,
+   "asn_v4": 24940,
+   "asn_v6": null,
+   "country_code": "FI",
+   "description": null,
+   "firmware_version": 5120,
+   "first_connected": 1786457453,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     24.9415,
+     60.1715
+    ]
+   },
+   "id": 1016998,
+   "is_anchor": false,
+   "is_public": true,
+   "last_connected": 1794153312,
+   "prefix_v4": "95.217.0.0/16",
+   "prefix_v6": null,
+   "status": {
+    "id": 1,
+    "name": "Connected",
+    "since": "2026-10-06T12:59:46Z"
+   },
+   "status_since": 1791291586,
+   "tags": [
+    {
+     "name": "system: Resolves A Correctly",
+     "slug": "system-resolves-a-correctly"
+    },
+    {
+     "name": "system: Resolves AAAA Correctly",
+     "slug": "system-resolves-aaaa-correctly"
+    },
+    {
+     "name": "system: IPv4 Works",
+     "slug": "system-ipv4-works"
+    },
+    {
+     "name": "system: IPv4 Capable",
+     "slug": "system-ipv4-capable"
+    },
+    {
+     "name": "system: IPv4 RFC1918",
+     "slug": "system-ipv4-rfc1918"
+    },
+    {
+     "name": "system: IPv4 Stable 30d",
+     "slug": "system-ipv4-stable-30d"
+    },
+    {
+     "name": "system: IPv4 Stable 1d",
+     "slug": "system-ipv4-stable-1d"
+    },
+    {
+     "name": "system: Software",
+     "slug": "system-software"
+    },
+    {
+     "name": "system: software",
+     "slug": "system-software-2"
+    }
+   ],
+   "total_uptime": 7695673,
+   "type": "Probe"
+  }
+ ]
+}

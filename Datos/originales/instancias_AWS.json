@@ -1,0 +1,42 @@
+{
+  "eu-south-2a": {
+    "nodo_id": "AWS_ES",
+    "city": "Zaragoza",
+    "country_code": "ES",
+    "latitude": 41.65698,
+    "longitude": -0.87752,
+    "asn": "16509",
+    "ipv4": "35.43.224.137",
+    "ipv6": "2a05:d011:34f:a560:27ff:8f85:9b2f:483c"
+  },
+  "eu-central-1c": {
+    "nodo_id": "AWS_DE",
+    "city": "Frankfurt",
+    "country_code": "DE",
+    "latitude": 50.11621,
+    "longitude": 8.68394,
+    "asn": "16509",
+    "ipv4": "63.176.152.224",
+    "ipv6": "2a05:d014:15ef:93d2:e271:d65:d019:567a"
+  },
+  "us-west-1a": {
+    "nodo_id": "AWS_US",
+    "city": "San Jose",
+    "country_code": "US",
+    "latitude": 37.33910,
+    "longitude": -121.89328,
+    "asn": "16509",
+    "ipv4": "18.145.252.188",
+    "ipv6": "2600:1f1c:8f3:32fa:358c:f034:35ad:7a92"
+  },
+  "ap-southeast-6c": {
+    "nodo_id": "AWS_NZ",
+    "city": "Auckland",
+    "country_code": "NZ",
+    "latitude": -36.84947,
+    "longitude": 174.76550,
+    "asn": "16509",
+    "ipv4": "3.103.104.13",
+    "ipv6": "2406:da12:8874:f8d8:29a7:1802:af3f:fb53"
+  }
+}

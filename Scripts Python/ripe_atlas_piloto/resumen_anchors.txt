@@ -1,0 +1,18 @@
+RESUMEN DE EXTRACCIÓN DE RIPE ATLAS ANCHORS
+Fecha de extracción UTC: 2026-11-12T15:16:22+00:00
+Total anunciado por la API: 1839
+Registros descargados: 1839
+Anchors deshabilitados: 735
+Sin coordenadas válidas: 0
+Con dirección IPv4: 1839
+Con dirección IPv6: 1672
+Sondas asociadas en estado Connected: 1034
+
+Candidatos preliminares (coordenadas válidas + anchor no deshabilitado
++ sonda Connected + dirección IP presente):
+IPv4: 1034
+IPv6: 965
+Dual-stack: 965
+
+Estos filtros no garantizan respuestas válidas en mediciones ni exactitud
+de las coordenadas. Verifica resultados reales y documenta la incertidumbre.

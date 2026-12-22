@@ -1,0 +1,194 @@
+INFORME DE RESULTADOS - IPv4
+========================================================================
+
+========================================================================
+INSTANCIA: ESPAÑA | FAMILIA: IPv4
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 48
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 47/48 (97.92 %)
+  Día 2: 46/48 (95.83 %)
+  Día 3: 47/48 (97.92 %)
+  Día 4: 46/48 (95.83 %)
+  Día 5: 46/48 (95.83 %)
+  Día 6: 46/48 (95.83 %)
+  Día 7: 46/48 (95.83 %)
+
+  Media diaria: 96.43 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 2: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 3: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 4: 1/138 paquetes perdidos (0.72 %); recibidos: 137
+  Día 5: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 6: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 7: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Media diaria de pérdida: 0.10 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 1.33 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 47
+  Probes utilizadas en el cálculo: 47
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 35.43.224.137
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: ALEMANIA | FAMILIA: IPv4
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 47
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 47/47 (100.00 %)
+  Día 2: 47/47 (100.00 %)
+  Día 3: 47/47 (100.00 %)
+  Día 4: 46/47 (97.87 %)
+  Día 5: 46/47 (97.87 %)
+  Día 6: 45/47 (95.74 %)
+  Día 7: 46/47 (97.87 %)
+
+  Media diaria: 98.48 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 2: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 3: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 4: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 5: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 6: 0/135 paquetes perdidos (0.00 %); recibidos: 135
+  Día 7: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Media diaria de pérdida: 0.00 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 1.16 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 47
+  Probes utilizadas en el cálculo: 47
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 63.176.152.224
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: AMÉRICA | FAMILIA: IPv4
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 47
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 47/47 (100.00 %)
+  Día 2: 47/47 (100.00 %)
+  Día 3: 47/47 (100.00 %)
+  Día 4: 46/47 (97.87 %)
+  Día 5: 46/47 (97.87 %)
+  Día 6: 46/47 (97.87 %)
+  Día 7: 46/47 (97.87 %)
+
+  Media diaria: 98.78 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 2: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 3: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 4: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 5: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 6: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 7: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Media diaria de pérdida: 0.00 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 0.33 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 47
+  Probes utilizadas en el cálculo: 47
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 18.145.252.188
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+
+
+========================================================================
+INSTANCIA: NUEVA ZELANDA | FAMILIA: IPv4
+========================================================================
+Días analizados: 7
+Días encontrados: [1, 2, 3, 4, 5, 6, 7]
+Probes identificadas: 47
+
+1. PORCENTAJE DE RESPUESTA
+  Día 1: 47/47 (100.00 %)
+  Día 2: 47/47 (100.00 %)
+  Día 3: 47/47 (100.00 %)
+  Día 4: 46/47 (97.87 %)
+  Día 5: 46/47 (97.87 %)
+  Día 6: 46/47 (97.87 %)
+  Día 7: 46/47 (97.87 %)
+
+  Media diaria: 98.78 %
+  Umbral mínimo: 90.00 %
+  Resultado: APTO
+
+2. PÉRDIDA DE PAQUETES
+  Día 1: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 2: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 3: 0/141 paquetes perdidos (0.00 %); recibidos: 141
+  Día 4: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 5: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Día 6: 0/137 paquetes perdidos (0.00 %); recibidos: 137
+  Día 7: 0/138 paquetes perdidos (0.00 %); recibidos: 138
+  Media diaria de pérdida: 0.00 %
+  Umbral máximo: 20.00 %
+  Resultado: APTO
+
+3. ESTABILIDAD DEL RTT
+  Variabilidad relativa robusta: 0.90 %
+  Umbral máximo: 20.00 %
+  Probes con al menos dos días de datos: 47
+  Probes utilizadas en el cálculo: 47
+  Resultado: ESTABLE
+
+4. CONSISTENCIA DEL DESTINO
+  Direcciones de destino: 3.103.104.13
+  Resultado: CONSISTENTE
+
+------------------------------------------------------------------------
+RESULTADO GLOBAL: APTO
+------------------------------------------------------------------------
+

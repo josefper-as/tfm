@@ -1,0 +1,45 @@
+country,city_original,city_normalizada
+GR,Athínai,Athens
+DE,Duesseldorf,Dusseldorf
+DE,Düsseldorf,Dusseldorf
+DE,"Düsseldorf, Germany",Dusseldorf
+DE,Frankfurt am Main,Frankfurt
+DE,"Frankfurt, Germany",Frankfurt
+PH,general santos city,General Santos
+DE,"Hamburg, Germany",Hamburg
+TR,İstanbul,Istanbul
+ID,Jakarta Pusat,Jakarta
+ID,Jakarta Selatan,Jakarta
+ZA,"Johannesburg, South Africa",Johannesburg
+MY,kuala lumpur,Kuala Lumpur
+PK,"Lahore, Pakistan",Lahore
+SI,LJubljana,Ljubljana
+SI,"Ljubljana, Slovenia",Ljubljana
+US,"Los Angeles, CA",Los Angeles
+US,"Miami, Florida",Miami
+IT,Milan,Milano
+US,New York City,New York
+DE,Nürnberg,Nuremberg
+JP,"Osaka, Japan",Osaka
+IT,Padua,Padova
+FR,"Paris, France",Paris
+FR,"Rennes, France",Rennes
+FR,Saint Denis,Saint-Denis
+FR,"SAINT DENIS, FRANCE",Saint-Denis
+RU,"Saint-Petersburg, Russian Federation",Saint Petersburg
+RU,St. Petersburg,Saint Petersburg
+US,"San Jose, CA",San Jose
+CL,Santiago de Chile,Santiago
+US,"Seattle, WA",Seattle
+BG,SOFIA,Sofia
+US,"Staten Island, New York City",Staten Island
+AU,"Sydney, Australia",Sydney
+TW,Taichung City,Taichung
+AR,"Tandil, Buenos Aires, Argentina",Buenos Aires
+DE,"Velbert, Germany",Velbert
+CH,Zurich,Zürich
+CH,"Zurich, Switzerland",Zürich
+BR,São Paulo,Sao Paulo
+KG,Bishkek (ex Frunze),Bishkek
+KZ,"Kazakhstan, Karaganda",Karaganda
+NL,"Amsterdam, Netherlands",Amsterdam

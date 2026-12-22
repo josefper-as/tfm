@@ -1,0 +1,12 @@
+# Variables de entorno
+.env
+
+# Resultados de experimentos
+/Resultados/
+
+# Base de datos de mediciones
+/Datos/procesados/mediciones.db
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc

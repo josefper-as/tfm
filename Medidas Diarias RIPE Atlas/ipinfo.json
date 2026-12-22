@@ -1,0 +1,238 @@
+{
+    "eu-south-2a": {
+        "ipv4": {
+            "ip": "35.43.224.137",
+            "hostname": "ec2-35-43-224-137.eu-south-2.compute.amazonaws.com",
+            "geo": {
+                "city": "Zaragoza",
+                "region": "Aragon",
+                "region_code": "AR",
+                "country": "Spain",
+                "country_code": "ES",
+                "continent": "Europe",
+                "continent_code": "EU",
+                "latitude": 41.65606,
+                "longitude": -0.87734,
+                "timezone": "Europe/Madrid",
+                "postal_code": "50001"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        },
+        "ipv6": {
+            "ip": "2a05:d011:34f:a560:27ff:8f85:9b2f:483c",
+            "geo": {
+                "city": "Zaragoza",
+                "region": "Aragon",
+                "region_code": "AR",
+                "country": "Spain",
+                "country_code": "ES",
+                "continent": "Europe",
+                "continent_code": "EU",
+                "latitude": 41.65606,
+                "longitude": -0.87734,
+                "timezone": "Europe/Madrid",
+                "postal_code": "50001"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        }
+    },
+    "eu-central-1c": {
+        "ipv4": {
+            "ip": "63.176.152.224",
+            "hostname": "ec2-63-176-152-224.eu-central-1.compute.amazonaws.com",
+            "geo": {
+                "city": "Frankfurt am Main",
+                "region": "Hesse",
+                "region_code": "HE",
+                "country": "Germany",
+                "country_code": "DE",
+                "continent": "Europe",
+                "continent_code": "EU",
+                "latitude": 50.11552,
+                "longitude": 8.68417,
+                "timezone": "Europe/Berlin",
+                "postal_code": "60306"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        },
+        "ipv6": {
+            "ip": "2a05:d014:15ef:93d2:e271:d65:d019:567a",
+            "geo": {
+                "city": "Frankfurt am Main",
+                "region": "Hesse",
+                "region_code": "HE",
+                "country": "Germany",
+                "country_code": "DE",
+                "continent": "Europe",
+                "continent_code": "EU",
+                "latitude": 50.11552,
+                "longitude": 8.68417,
+                "timezone": "Europe/Berlin",
+                "postal_code": "60306"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        }
+    },
+    "us-west-1a": {
+        "ipv4": {
+            "ip": "18.145.252.188",
+            "hostname": "ec2-18-145-252-188.us-west-1.compute.amazonaws.com",
+            "geo": {
+                "city": "San Jose",
+                "region": "California",
+                "region_code": "CA",
+                "country": "United States",
+                "country_code": "US",
+                "continent": "North America",
+                "continent_code": "NA",
+                "latitude": 37.33939,
+                "longitude": -121.89496,
+                "timezone": "America/Los_Angeles",
+                "postal_code": "95110"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        },
+        "ipv6": {
+            "ip": "2600:1f1c:8f3:32fa:358c:f034:35ad:7a92",
+            "geo": {
+                "city": "San Jose",
+                "region": "California",
+                "region_code": "CA",
+                "country": "United States",
+                "country_code": "US",
+                "continent": "North America",
+                "continent_code": "NA",
+                "latitude": 37.33939,
+                "longitude": -121.89496,
+                "timezone": "America/Los_Angeles",
+                "postal_code": "95110"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        }
+    },
+    "ap-southeast-6c": {
+        "ipv4": {
+            "ip": "3.103.104.13",
+            "hostname": "ec2-3-103-104-13.ap-southeast-6.compute.amazonaws.com",
+            "geo": {
+                "city": "Auckland",
+                "region": "Auckland",
+                "region_code": "AUK",
+                "country": "New Zealand",
+                "country_code": "NZ",
+                "continent": "Oceania",
+                "continent_code": "OC",
+                "latitude": -36.84853,
+                "longitude": 174.76349,
+                "timezone": "Pacific/Auckland",
+                "postal_code": "1010"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        },
+        "ipv6": {
+            "ip": "2406:da12:8874:f8d8:29a7:1802:af3f:fb53",
+            "geo": {
+                "city": "Auckland",
+                "region": "Auckland",
+                "region_code": "AUK",
+                "country": "New Zealand",
+                "country_code": "NZ",
+                "continent": "Oceania",
+                "continent_code": "OC",
+                "latitude": -36.84853,
+                "longitude": 174.76349,
+                "timezone": "Pacific/Auckland",
+                "postal_code": "1010"
+            },
+            "as": {
+                "asn": "AS16509",
+                "name": "Amazon.com, Inc.",
+                "domain": "amazon.com",
+                "type": "hosting"
+            },
+            "is_place": false,
+            "is_anonymous": false,
+            "is_anycast": false,
+            "is_hosting": true,
+            "is_mobile": false,
+            "is_satellite": false
+        }
+    }
+}

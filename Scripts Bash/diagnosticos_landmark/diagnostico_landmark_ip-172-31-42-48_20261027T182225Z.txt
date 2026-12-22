@@ -1,0 +1,447 @@
+INFORME DE DIAGNOSTICO DE NODO DE MEDICION
+Fecha UTC: 2026-10-27 18:22:25
+Archivo: diagnostico_landmark_ip-172-31-42-48_20261027T182225Z.txt
+
+============================================================
+1. SISTEMA E IDENTIFICACION
+============================================================
+
+$ hostnamectl
+  Static hostname: ip-172-31-42-48
+        Icon name: computer-vm
+          Chassis: vm 🖴
+Chassis Asset Tag: Amazon EC2
+       Machine ID: ec27dcd417242f4867b136e0106521cc
+          Boot ID: 38e40fb7d868461fabceff00d30ebb5e
+   Virtualization: amazon
+ Operating System: Ubuntu 26.04.1 LTS
+           Kernel: Linux 7.0.0-1014-aws
+     Architecture: x86-64
+  Hardware Vendor: Amazon EC2
+   Hardware Model: t3.micro
+ Firmware Version: 1.0
+    Firmware Date: Mon 2017-10-16
+     Firmware Age: 9y 1w 4d
+
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+
+$ uptime
+ 18:22:25 up  1:43,  1 user,  load average: 0.00, 0.00, 0.00
+
+$ timedatectl
+               Local time: Tue 2026-10-27 18:22:26 UTC
+           Universal time: Tue 2026-10-27 18:22:26 UTC
+                 RTC time: Tue 2026-10-27 18:22:25
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+
+============================================================
+2. INTERFACES Y DIRECCIONES IP
+============================================================
+
+$ ip -brief address
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.42.48/20 metric 100 2a05:d011:34f:a560:27ff:8f85:9b2f:483c/128 fe80::4ff:ceff:fee4:1cd3/64 
+
+$ ip link show
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: ens5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 06:ff:ce:e4:1c:d3 brd ff:ff:ff:ff:ff:ff
+    altname enp0s5
+    altname enx06ffcee41cd3
+
+$ ip -4 addr show scope global
+2: ens5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc mq state UP group default qlen 1000
+    altname enp0s5
+    altname enx06ffcee41cd3
+    inet 172.31.42.48/20 metric 100 brd 172.31.47.255 scope global dynamic ens5
+       valid_lft 2819sec preferred_lft 2819sec
+
+$ ip -6 addr show scope global
+2: ens5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 state UP qlen 1000
+    inet6 2a05:d011:34f:a560:27ff:8f85:9b2f:483c/128 scope global dynamic noprefixroute 
+       valid_lft 450sec preferred_lft 140sec
+
+============================================================
+3. TABLAS DE ENCAMINAMIENTO
+============================================================
+
+$ ip -4 route
+default via 172.31.32.1 dev ens5 proto dhcp src 172.31.42.48 metric 100 
+172.31.0.2 via 172.31.32.1 dev ens5 proto dhcp src 172.31.42.48 metric 100 
+172.31.32.0/20 dev ens5 proto kernel scope link src 172.31.42.48 metric 100 
+172.31.32.1 dev ens5 proto dhcp scope link src 172.31.42.48 metric 100 
+
+$ ip -6 route
+2a05:d011:34f:a500::/56 dev ens5 proto ra metric 100 pref medium
+fe80::/64 dev ens5 proto kernel metric 256 pref medium
+default nhid 1170232814 via fe80::4ff:cfff:fe05:f5ff dev ens5 proto ra metric 100 expires 1790sec pref medium
+
+$ ip -4 route get 8.8.8.8
+8.8.8.8 via 172.31.32.1 dev ens5 src 172.31.42.48 uid 1000 
+    cache 
+
+$ ip -6 route get 2001:4860:4860::8888
+2001:4860:4860::8888 from :: via fe80::4ff:cfff:fe05:f5ff dev ens5 proto ra src 2a05:d011:34f:a560:27ff:8f85:9b2f:483c metric 100 pref medium
+
+============================================================
+4. RESOLUCION DNS
+============================================================
+
+$ getent ahostsv4 atlas.ripe.net
+193.0.11.37     STREAM ui.prod.atlas.ripe.net
+193.0.11.37     DGRAM  
+193.0.11.37     RAW    
+
+$ getent ahostsv6 atlas.ripe.net
+2001:67c:2e8:25::c100:b25 STREAM ui.prod.atlas.ripe.net
+2001:67c:2e8:25::c100:b25 DGRAM  
+2001:67c:2e8:25::c100:b25 RAW    
+
+$ getent ahostsv4 ripe.net
+193.0.11.51     STREAM ripe.net
+193.0.11.51     DGRAM  
+193.0.11.51     RAW    
+
+$ getent ahostsv6 ripe.net
+2001:67c:2e8:25::c100:b33 STREAM ripe.net
+2001:67c:2e8:25::c100:b33 DGRAM  
+2001:67c:2e8:25::c100:b33 RAW    
+
+============================================================
+5. CONECTIVIDAD BASICA IPv4
+============================================================
+
+$ ping -4 -c 5 -W 3 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=8.06 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=117 time=8.01 ms
+
+--- 8.8.8.8 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4005ms
+rtt min/avg/max/mdev = 8.010/8.035/8.064/0.017 ms
+
+$ ping -4 -c 5 -W 3 1.1.1.1
+PING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=56 time=10.6 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=56 time=10.7 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=56 time=10.6 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=56 time=11.0 ms
+64 bytes from 1.1.1.1: icmp_seq=5 ttl=56 time=10.6 ms
+
+--- 1.1.1.1 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4006ms
+rtt min/avg/max/mdev = 10.590/10.699/10.957/0.132 ms
+
+============================================================
+6. CONECTIVIDAD BASICA IPv6
+============================================================
+
+$ ping -6 -c 5 -W 3 2001:4860:4860::8888
+PING 2001:4860:4860::8888 (2001:4860:4860::8888) 56 data bytes
+64 bytes from 2001:4860:4860::8888: icmp_seq=1 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=2 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=3 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=4 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=5 ttl=117 time=10.7 ms
+
+--- 2001:4860:4860::8888 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4007ms
+rtt min/avg/max/mdev = 10.620/10.652/10.697/0.027 ms
+
+$ ping -6 -c 5 -W 3 2606:4700:4700::1111
+PING 2606:4700:4700::1111 (2606:4700:4700::1111) 56 data bytes
+64 bytes from 2606:4700:4700::1111: icmp_seq=1 ttl=56 time=9.19 ms
+64 bytes from 2606:4700:4700::1111: icmp_seq=2 ttl=56 time=11.5 ms
+64 bytes from 2606:4700:4700::1111: icmp_seq=3 ttl=56 time=10.5 ms
+64 bytes from 2606:4700:4700::1111: icmp_seq=4 ttl=54 time=10.5 ms
+64 bytes from 2606:4700:4700::1111: icmp_seq=5 ttl=54 time=10.6 ms
+
+--- 2606:4700:4700::1111 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4006ms
+rtt min/avg/max/mdev = 9.189/10.468/11.498/0.738 ms
+
+============================================================
+7. ACCESO HTTPS A RIPE ATLAS
+============================================================
+
+Prueba IPv4:
+HTTP=200 DNS=0.000580s TCP=0.048805s TLS=0.106259s TOTAL=0.155599s
+
+Prueba IPv6:
+HTTP=200 DNS=0.000654s TCP=0.047482s TLS=0.103596s TOTAL=0.151547s
+
+============================================================
+8. ACCESO A LA API DE RIPE ATLAS
+============================================================
+
+API mediante IPv4:
+HTTP=301 TOTAL=0.143509s
+
+API mediante IPv6:
+HTTP=301 TOTAL=0.129509s
+
+============================================================
+9. LATENCIA Y PERDIDA DE PAQUETES
+============================================================
+
+IPv4: 20 paquetes a Google DNS
+
+$ ping -4 -c 20 -W 3 8.8.8.8
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=117 time=7.99 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=117 time=8.02 ms
+64 bytes from 8.8.8.8: icmp_seq=4 ttl=117 time=8.02 ms
+64 bytes from 8.8.8.8: icmp_seq=5 ttl=117 time=8.08 ms
+64 bytes from 8.8.8.8: icmp_seq=6 ttl=117 time=8.05 ms
+64 bytes from 8.8.8.8: icmp_seq=7 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=8 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=9 ttl=117 time=8.02 ms
+64 bytes from 8.8.8.8: icmp_seq=10 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=11 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=12 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=13 ttl=117 time=8.06 ms
+64 bytes from 8.8.8.8: icmp_seq=14 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=15 ttl=117 time=8.11 ms
+64 bytes from 8.8.8.8: icmp_seq=16 ttl=117 time=8.03 ms
+64 bytes from 8.8.8.8: icmp_seq=17 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=18 ttl=117 time=8.07 ms
+64 bytes from 8.8.8.8: icmp_seq=19 ttl=117 time=8.04 ms
+64 bytes from 8.8.8.8: icmp_seq=20 ttl=117 time=8.06 ms
+
+--- 8.8.8.8 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 19034ms
+rtt min/avg/max/mdev = 7.988/8.041/8.110/0.024 ms
+
+IPv6: 20 paquetes a Google DNS
+
+$ ping -6 -c 20 -W 3 2001:4860:4860::8888
+PING 2001:4860:4860::8888 (2001:4860:4860::8888) 56 data bytes
+64 bytes from 2001:4860:4860::8888: icmp_seq=1 ttl=117 time=10.8 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=2 ttl=117 time=10.8 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=3 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=4 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=5 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=6 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=7 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=8 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=9 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=10 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=11 ttl=117 time=10.8 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=12 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=13 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=14 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=15 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=16 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=17 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=18 ttl=117 time=10.7 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=19 ttl=117 time=10.6 ms
+64 bytes from 2001:4860:4860::8888: icmp_seq=20 ttl=117 time=10.7 ms
+
+--- 2001:4860:4860::8888 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 19034ms
+rtt min/avg/max/mdev = 10.613/10.678/10.840/0.062 ms
+
+============================================================
+10. RUTAS HACIA DESTINOS EXTERNOS
+============================================================
+
+$ tracepath -4 8.8.8.8
+ 1?: [LOCALHOST]                      pmtu 9001
+ 1:  ip-172-31-32-1.eu-south-2.compute.internal            0.103ms pmtu 1500
+ 1:  242.4.100.3                                           7.810ms asymm  6 
+ 2:  no reply
+ 3:  209.85.149.178                                        7.704ms asymm  6 
+ 4:  no reply
+ 5:  no reply
+ 6:  no reply
+ 7:  no reply
+ 8:  no reply
+ 9:  no reply
+10:  no reply
+11:  no reply
+12:  no reply
+13:  no reply
+14:  no reply
+15:  no reply
+16:  no reply
+17:  no reply
+18:  no reply
+19:  no reply
+20:  no reply
+21:  no reply
+22:  no reply
+23:  no reply
+24:  no reply
+25:  no reply
+26:  no reply
+27:  no reply
+28:  no reply
+29:  no reply
+30:  no reply
+     Too many hops: pmtu 1500
+     Resume: pmtu 1500 
+
+$ tracepath -6 2001:4860:4860::8888
+ 1?: [LOCALHOST]                        0.014ms pmtu 9001
+ 1:  _gateway                                              0.096ms pmtu 1500
+ 1:  2620:107:4000:cfff::f204:5c87                        10.757ms asymm  6 
+ 2:  no reply
+ 3:  2001:4860:1:1::17b4                                  10.444ms !A
+     Resume: pmtu 1500 
+
+============================================================
+11. PRUEBAS TCP
+============================================================
+
+$ nc -4 -vz -w 5 8.8.8.8 443
+Connection to 8.8.8.8 443 port [tcp/https] succeeded!
+
+$ nc -6 -vz -w 5 2001:4860:4860::8888 443
+Connection to 2001:4860:4860::8888 443 port [tcp/https] succeeded!
+
+============================================================
+12. RELOJ Y SINCRONIZACION HORARIA
+============================================================
+
+$ date -u
+Tue Oct 27 18:24:49 UTC 2026
+
+$ timedatectl
+               Local time: Tue 2026-10-27 18:24:49 UTC
+           Universal time: Tue 2026-10-27 18:24:49 UTC
+                 RTC time: Tue 2026-10-27 18:24:49
+                Time zone: Etc/UTC (UTC, +0000)
+System clock synchronized: yes
+              NTP service: active
+          RTC in local TZ: no
+
+$ timedatectl timesync-status
+Command requires systemd-timesyncd.service, but it is not available: The name org.freedesktop.timesync1 was not provided by any .service files
+[Aviso: el comando ha terminado con codigo 1]
+
+============================================================
+13. VERSIONES DE LAS HERRAMIENTAS
+============================================================
+
+$ ping -V
+ping from iputils 20250605
+libcap: yes, IDN: yes, NLS: no, error.h: yes, getrandom(): yes, __fpending(): yes
+
+$ curl --version
+curl 8.18.0 (x86_64-pc-linux-gnu) libcurl/8.18.0 OpenSSL/3.5.5 zlib/1.3.1 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.2 libssh2/1.11.1 nghttp2/1.68.0 librtmp/2.3 mit-krb5/1.22.1 OpenLDAP/2.6.10
+Release-Date: 2026-01-07, security patched: 8.18.0-1ubuntu2.8
+Protocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns ldap ldaps mqtt pop3 pop3s rtmp rtsp scp sftp smb smbs smtp smtps telnet tftp ws wss
+Features: alt-svc AsynchDNS brotli GSS-API HSTS HTTP2 HTTPS-proxy IDN IPv6 Kerberos Largefile libz NTLM PSL SPNEGO SSL threadsafe TLS-SRP UnixSockets zstd
+
+$ tracepath --version
+tracepath: invalid option -- '-'
+
+Usage
+  tracepath [options] <destination>
+
+Options:
+  -4             use IPv4
+  -6             use IPv6
+  -b             print both name and IP
+  -l <length>    use packet <length>
+  -m <hops>      use maximum <hops>
+  -n             no reverse DNS name resolution
+  -p <port>      use destination <port>
+  -V             print version and exit
+  <destination>  DNS name or IP address
+
+For more details see tracepath(8).
+[Aviso: el comando ha terminado con codigo 255]
+
+$ nc -h
+OpenBSD netcat (Debian patchlevel 1.234-1)
+usage: nc [-46CDdFhklNnrStUuvZz] [-I length] [-i interval] [-M ttl]
+	  [-m minttl] [-O length] [-P proxy_username] [-p source_port]
+	  [-q seconds] [-s sourceaddr] [-T keyword] [-V rtable] [-W recvlimit]
+	  [-w timeout] [-X proxy_protocol] [-x proxy_address[:port]]
+	  [destination] [port]
+	Command Summary:
+		-4		Use IPv4
+		-6		Use IPv6
+		-b		Allow broadcast
+		-C		Send CRLF as line-ending
+		-D		Enable the debug socket option
+		-d		Detach from stdin
+		-F		Pass socket fd
+		-h		This help text
+		-I length	TCP receive buffer length
+		-i interval	Delay interval for lines sent, ports scanned
+		-k		Keep inbound sockets open for multiple connects
+		-l		Listen mode, for inbound connects
+		-M ttl		Outgoing TTL / Hop Limit
+		-m minttl	Minimum incoming TTL / Hop Limit
+		-N		Shutdown the network socket after EOF on stdin
+		-n		Suppress name/port resolutions
+		-O length	TCP send buffer length
+		-P proxyuser	Username for proxy authentication
+		-p port		Specify local port for remote connects
+		-q secs		quit after EOF on stdin and delay of secs
+		-r		Randomize remote ports
+		-S		Enable the TCP MD5 signature option
+		-s sourceaddr	Local source address
+		-T keyword	TOS value
+		-t		Answer TELNET negotiation
+		-U		Use UNIX domain socket
+		-u		UDP mode
+		-V rtable	Specify alternate routing table
+		-v		Verbose
+		-W recvlimit	Terminate after receiving a number of packets
+		-w timeout	Timeout for connects and final net reads
+		-X proto	Proxy protocol: "4", "4A", "5" (SOCKS) or "connect"
+		-x addr[:port]	Specify proxy address and port
+		-Z		DCCP mode
+		-z		Zero-I/O mode [used for scanning]
+	Port numbers can be individual or ranges: lo-hi [inclusive]
+
+============================================================
+14. RESUMEN DE DIRECCIONES Y CONFIGURACION
+============================================================
+Hostname:
+ip-172-31-42-48
+
+Interfaces:
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens5             UP             172.31.42.48/20 metric 100 2a05:d011:34f:a560:27ff:8f85:9b2f:483c/128 fe80::4ff:ceff:fee4:1cd3/64 
+
+Ruta IPv4 predeterminada:
+default via 172.31.32.1 dev ens5 proto dhcp src 172.31.42.48 metric 100 
+
+Ruta IPv6 predeterminada:
+default nhid 1170232814 via fe80::4ff:cfff:fe05:f5ff dev ens5 proto ra metric 100 expires 1791sec pref medium
+
+Direcciones IPv4 publicas detectadas mediante servicios externos:
+51.48.12.83
+
+Direcciones IPv6 publicas detectadas mediante servicios externos:
+<!DOCTYPE html><html lang="en-US"><head><title>Just a moment...</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=Edge"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="content-security-policy" content="default-src &#39;none&#39;; script-src &#39;nonce-rCgylPJkOxls7ZxyU8guOU&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv="refresh" content="360"></head><body><div class="main-wrapper" role="main"><div class="main-content"><noscript><div class="h2"><span id="challenge-error-text">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce="rCgylPJkOxls7ZxyU8guOU">(function(){window._cf_chl_opt = {cFPWv: 'g',cH: 'MA.dwTZXH6J0s4DT7AbE0AS0yV52ztHNNx6z9iAY1Bw-1793125489-1.2.1.1-32UtElpdoAxSYUt4VKcNOM3jEBH5tDfK6gn1HNn8hzeku0WuWgyFH8LNDWqat5kr',cITimeS: '1793125489',cN: 'rCgylPJkOxls7ZxyU8guOU',cRay: 'a513bd680a901451',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:"/ip?__cf_chl_tk=TF7tc1DB0ly33YhXuAQ_Hq9MD6rVCKfUCqKwfT6w5iA-1793125489-1.0.1.1-cq3j52BOLXlpdhkphMramfnBosWpH936yf3RN5hbzR4",cvId: '3',cZone: 'ifconfig.co',fa:"/ip?__cf_chl_f_tk=TF7tc1DB0ly33YhXuAQ_Hq9MD6rVCKfUCqKwfT6w5iA-1793125489-1.0.1.1-cq3j52BOLXlpdhkphMramfnBosWpH936yf3RN5hbzR4",md: 'rhV0o5CfcubF9AfaQmwnd..h6PEV8EKPxz0tY6VGo4c-1793125489-1.2.1.1-6xtZqw9.jRnT6tW2FPDdIlm8gVXWToAC8bZB.mCTTnpotnvTw9nT9aWSbI7RHWcjGVp0Nx.tATbgFcAwNN0f0kQy1cfMIVZQmwVXWjXdLTKhx_xKcSoPJve72xbq81MeK8loLlcAkU9Q3d6AbrGFQ51cr3o8fssVj5YmCdvcR1XxFrViZtBzWx8Ieu05232PpSBYv7dZH7JBY8BE_FEbvsD4_MCDTpGNcSlH3B3QCmL27XIpzDdRnptuoM7so7AV8uErN3fdMXZ6fmUTPBfQndejNrolxnJP4BJrMrh.wBASQRjo6uKt7qKmTrX2QMhMfb7UGzwj8r2N8dhNbl3Zb3xlO83itzHKoXEZ1VPiZ7FcMM1XMlEOCYIixKf_ov_2yvxcxzY4e1Dc7uwwBOAXkhJ3SbdeX9K.TcKxfcvtnZ5r3NBHaqiIW8KXJoQdJLmxkPsgXG_kxB8vC678E4h9AVOaYaoIMzYRF1KSoQkr1BNGfsem1UoKrpB4PSQyMXn34ByPJ0sEuO18dNKLMSmG54GNGJbwMUizUSSc08UGH11nIPAqxu3FyZjdeZPxDMehSmDEwxPUkSHxa3kjm_6sDjv3V5JjrT980yIJPzCk9WVv6TgYUYNzCIlkasMKjOWTyeM7dbVrRP_7PhDwQsdV0zsL3F.8AqfLYkFbMo9ZpX6k4hkslCKV3kYwOkyR0bwOi2Z3vNj7ASYXZ6AcppKnIvFTcR378pyQhE6a3.iDAo5hudh5cBMyzOphA6_ViHrQ77VTVM5gDpk.T5xeFp7laB91hM9kWl1l.diNBGdyy2mxRP8FQAxb8p9Qcko8Hr8tOsOLgQ2Zr3fgIkkjbpWCfspCCIMjeGo_KXE_cvPwogtkf_mYrwUOzd6gYv53BCqNgBTxzoamdpIojhZlaZrszwtOxxk2eZgIa.ioXHwVYaTDzV8x..iVdEibYpopk_L.qY0FhPu3xzfmxvy3Euq6pwffFzv.dA778WITeLs9xkQ',mdrd: 'z7OrENp106qgpaF4yer_DcJS6u1tlpDiKdQKXOI81ec-1793125489-1.2.1.1-IfOcDZPKkcviZ7Vy4MQb.p79p8t1fodJ_L0EaaxoUPVTMO40HYAeY5k7ce5WLuz07vk4v2DG9x2tg7l11yobidSwqmace3Kvp62RttWto8QAKHCZDKt7HjYbQbJN65EzCqnUdFEsBxz8VexNNzaLIh9Aq_IAvcQn3JjnS3hoF6LqbCdfjWW36kHr4PeUX7ZI9rjjqjswM9ctM4M4uGqZ0w',};var a = document.createElement('script');a.nonce = 'rCgylPJkOxls7ZxyU8guOU';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a513bd680a901451';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,"/ip?__cf_chl_rt_tk=TF7tc1DB0ly33YhXuAQ_Hq9MD6rVCKfUCqKwfT6w5iA-1793125489-1.0.1.1-cq3j52BOLXlpdhkphMramfnBosWpH936yf3RN5hbzR4"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>
+============================================================
+FIN DEL DIAGNOSTICO
+============================================================
+Fecha UTC de finalizacion: 2026-10-27 18:24:49
+Informe guardado en: diagnostico_landmark_ip-172-31-42-48_20261027T182225Z.txt

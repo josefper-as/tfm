@@ -1,0 +1,3 @@
+﻿family,measurement_id,status,rows_returned,valid_rtt_rows,unique_probes,message
+IPv4,224477546,ok,12,12,12,
+IPv6,224539454,ok,17,17,17,
