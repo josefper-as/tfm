@@ -33,7 +33,7 @@ import ipaddress
 import re
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-LOGS_DIR = (SCRIPT_DIR / ".." / ".." / "Medidas Diarias RIPE Atlas").resolve()
+LOGS_DIR = (SCRIPT_DIR / ".." / ".." / "Datos" / "originales" / "Medidas Diarias RIPE Atlas").resolve()
 LOG_FILES = {
     "América": (LOGS_DIR / "estabilidad_landmark_america.log").resolve(),
     "Alemania": (LOGS_DIR / "estabilidad_landmark_germany.log").resolve(),
