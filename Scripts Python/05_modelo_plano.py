@@ -165,7 +165,7 @@ def save_importance(family, landmark_ids, importances):
     return path
 
 
-def save_and_compare_target_ids(family, include_aws, target_ids_train, target_ids_test):
+def save_and_compare_target_ids(family, include_aws, target_ids_train, target_ids_test, seed):
     """Guarda los targets y los compara con la otra variante experimental."""
 
     current_variant = "con_aws" if include_aws else "sin_aws"
@@ -176,7 +176,7 @@ def save_and_compare_target_ids(family, include_aws, target_ids_train, target_id
     audit_data = {
         "familia": family,
         "variante": current_variant,
-        "semilla": RANDOM_SEED,
+        "semilla": seed,
         "target_ids_train": target_ids_train,
         "target_ids_test": target_ids_test,
     }
@@ -184,7 +184,10 @@ def save_and_compare_target_ids(family, include_aws, target_ids_train, target_id
     with audit_path.open("w", encoding="utf-8") as file:
         json.dump(audit_data, file, ensure_ascii=False, indent=4)
 
-    other_path = BASE_OUTPUT_DIR / other_variant / audit_path.name
+    other_path = (
+        BASE_OUTPUT_DIR / str(seed)
+        / other_variant / audit_path.name
+    )
 
     if not other_path.is_file():
         print(
@@ -198,7 +201,7 @@ def save_and_compare_target_ids(family, include_aws, target_ids_train, target_id
     if other_data.get("familia") != family:
         raise ValueError("La familia de direcciones no coincide en la auditoría.")
 
-    if other_data.get("semilla") != RANDOM_SEED:
+    if other_data.get("semilla") != seed:
         raise ValueError("Las semillas no coinciden entre variantes.")
 
     train_match = set(target_ids_train) == set(other_data["target_ids_train"])
@@ -217,13 +220,13 @@ def save_and_compare_target_ids(family, include_aws, target_ids_train, target_id
     return audit_path
 
 
-def train_and_evaluate(family, preparation_module, include_aws):
+def train_and_evaluate(family, preparation_module, include_aws, seed):
     print(f"\n{'=' * 58}\nMODELO PLANO: {family}\n{'=' * 58}")
 
     data = preparation_module.preparar_experimento(
         family,
         train_ratio=0.80,
-        seed=RANDOM_SEED,
+        seed=seed,
         include_aws=include_aws,
     )
 
@@ -275,11 +278,15 @@ def train_and_evaluate(family, preparation_module, include_aws):
         include_aws,
         target_ids_train,
         target_ids_test,
+        seed,
     )
 
     # Se predicen coordenadas XYZ para evitar la discontinuidad +/-180°.
     y_train_xyz = latlon_to_xyz(y_train)
-    model = RandomForestRegressor(**MODEL_PARAMETERS)
+    model_parameters = MODEL_PARAMETERS.copy()
+    model_parameters["random_state"] = seed
+
+    model = RandomForestRegressor(**model_parameters)
     model.fit(X_train, y_train_xyz)
 
     predicted_xyz = model.predict(X_test)
@@ -296,10 +303,10 @@ def train_and_evaluate(family, preparation_module, include_aws):
         "landmarks_aws": int(data["landmarks_aws"]),
         "include_aws": bool(include_aws),
         "n_targets_entrenamiento": int(len(X_train)),
-        "semilla": RANDOM_SEED,
+        "semilla": seed,
         "representacion_salida": "coordenadas_cartesianas_unitarias_XYZ",
         "predicciones_con_vector_respaldo": fallback_count,
-        "hiperparametros": MODEL_PARAMETERS,
+        "hiperparametros": model_parameters,
         "fecha_ejecucion_utc": datetime.now(timezone.utc).isoformat(),
     })
 
@@ -315,9 +322,9 @@ def train_and_evaluate(family, preparation_module, include_aws):
         "preprocesamiento": {
             "metodo_imputacion": "mediana_por_landmark_calculada_solo_con_entrenamiento",
         },
-        "parametros": MODEL_PARAMETERS,
+        "parametros": model_parameters,
         "representacion_salida": "cartesiana_unitaria_xyz",
-        "semilla": RANDOM_SEED,
+        "semilla": seed,
     }, model_path)
 
     predictions_path = save_predictions(
@@ -359,11 +366,21 @@ def main(argv=None):
         action="store_true",
         help="Incluye los landmarks AWS además de los landmarks RIPE Atlas.",
     )
+    parser.add_argument(
+        "--semilla",
+        type=int,
+        default=RANDOM_SEED,
+        help="Semilla aleatoria utilizada en la partición y el entrenamiento."
+    )
     args = parser.parse_args(argv)
+    seed = args.semilla
+
+    if not 0 <= seed <= 2**32 - 1:
+        parser.error("La semilla debe estar entre 0 y 2**32 - 1.")
 
     global OUTPUT_DIR
     variant = "con_aws" if args.aws else "sin_aws"
-    OUTPUT_DIR = BASE_OUTPUT_DIR / variant
+    OUTPUT_DIR = BASE_OUTPUT_DIR / str(seed) / variant
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     print(f"Variante seleccionada: {variant}")
@@ -373,7 +390,7 @@ def main(argv=None):
     for family in ("IPv4", "IPv6"):
         try:
             results.append(
-                train_and_evaluate(family, preparation_module, args.aws)
+                train_and_evaluate(family, preparation_module, args.aws, seed)
             )
         except Exception as error:
             print(f"\nERROR en {family}: {type(error).__name__}: {error}")

@@ -58,7 +58,7 @@ COUNTRIES = {
 }
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-LOGS_DIR = (SCRIPT_DIR / ".." / "Medidas Diarias RIPE Atlas").resolve()
+LOGS_DIR = (SCRIPT_DIR / ".." / ".." / "Medidas Diarias RIPE Atlas").resolve()
 FILE_PATTERN = re.compile(
     r"^RIPE-Atlas-measurement-\d+-"
     r"(spain|germany|america|newzealand)([1-7])\.json$",

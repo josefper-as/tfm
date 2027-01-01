@@ -37,7 +37,7 @@ from urllib.request import Request, urlopen
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 DEFAULT_INPUT = SCRIPT_DIR / "ripe_atlas_piloto" / "anchors_completo.csv"
-DEFAULT_OUTPUT_DIR = SCRIPT_DIR / ".." / "Datos" / "originales"
+DEFAULT_OUTPUT_DIR = SCRIPT_DIR / ".." / ".." / "Datos" / "originales"
 API = "https://atlas.ripe.net/api/v2"
 USER_AGENT = "anchor-landmark-evaluator/2.0"
 MAX_RETRY_AFTER = 120

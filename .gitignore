@@ -1,6 +1,9 @@
 # Variables de entorno
 .env
 
+# Pruebas iniciales
+/Scripts Python/pruebas/*/
+
 # Resultados de experimentos
 /Resultados/
 

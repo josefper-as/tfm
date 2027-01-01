@@ -291,7 +291,7 @@ def calculate_coordinate_metrics(y_true, y_pred):
 # CLASIFICADORES JERÁRQUICOS
 # ============================================================
 
-def fit_classifier_or_constant(X, labels):
+def fit_classifier_or_constant(X, labels, seed=None):
     """Entrena un Random Forest o conserva una única clase si solo existe una."""
     labels = np.asarray(labels, dtype=object)
     classes = np.unique(labels)
@@ -302,7 +302,10 @@ def fit_classifier_or_constant(X, labels):
     if len(classes) == 1:
         return {"tipo": "constante", "valor": str(classes[0])}
 
-    model = RandomForestClassifier(**CLASSIFIER_PARAMETERS)
+    parameters = CLASSIFIER_PARAMETERS.copy()
+    if seed is not None:
+        parameters["random_state"] = seed
+    model = RandomForestClassifier(**parameters)
     model.fit(X, labels)
     return {"tipo": "random_forest", "modelo": model}
 
@@ -452,17 +455,17 @@ def save_training_diagnostics(
 
 
 def train_hierarchical_classifiers(
-    X_train, regions_train, countries_train, cities_train, level
+    X_train, regions_train, countries_train, cities_train, level, seed=None
 ):
     """Entrena solo los niveles solicitados, condicionados por etiquetas reales de train."""
-    region_model = fit_classifier_or_constant(X_train, regions_train)
+    region_model = fit_classifier_or_constant(X_train, regions_train, seed)
 
     country_models = {}
     if level >= 1:
         for region in np.unique(regions_train):
             mask = regions_train == region
             country_models[str(region)] = fit_classifier_or_constant(
-                X_train[mask], countries_train[mask]
+                X_train[mask], countries_train[mask], seed
             )
 
     city_models = {}
@@ -470,7 +473,7 @@ def train_hierarchical_classifiers(
         for country in np.unique(countries_train):
             mask = countries_train == country
             city_models[str(country)] = fit_classifier_or_constant(
-                X_train[mask], cities_train[mask]
+                X_train[mask], cities_train[mask], seed
             )
 
     return region_model, country_models, city_models
@@ -512,14 +515,17 @@ def predict_hierarchy(
 # REGRESORES GEOGRÁFICOS REGIONALES
 # ============================================================
 
-def train_regional_regressors(X_train, y_train, regions_train):
+def train_regional_regressors(X_train, y_train, regions_train, seed=None):
     """Entrena un regresor XYZ independiente para cada región real de train."""
     y_train_xyz = latlon_to_xyz(y_train)
     regressors = {}
 
     for region in np.unique(regions_train):
         mask = regions_train == region
-        model = RandomForestRegressor(**REGRESSOR_PARAMETERS)
+        parameters = REGRESSOR_PARAMETERS.copy()
+        if seed is not None:
+            parameters["random_state"] = seed
+        model = RandomForestRegressor(**parameters)
         model.fit(X_train[mask], y_train_xyz[mask])
         regressors[str(region)] = {
             "modelo": model,
@@ -557,7 +563,7 @@ def predict_regional_coordinates(X_test, predicted_regions, regressors):
 # ============================================================
 
 def save_and_compare_target_ids(
-    family, include_aws, target_ids_train, target_ids_test
+    family, include_aws, target_ids_train, target_ids_test, seed
 ):
     """Guarda los targets y los compara con la otra variante experimental."""
     current_variant = "con_aws" if include_aws else "sin_aws"
@@ -568,7 +574,7 @@ def save_and_compare_target_ids(
         "familia": family,
         "variante": current_variant,
         "nivel": CURRENT_LEVEL,
-        "semilla": RANDOM_SEED,
+        "semilla": seed,
         "target_ids_train": target_ids_train,
         "target_ids_test": target_ids_test,
     }
@@ -577,7 +583,7 @@ def save_and_compare_target_ids(
         json.dump(audit_data, file, ensure_ascii=False, indent=4)
 
     other_path = (
-        BASE_OUTPUT_DIR / other_variant
+        BASE_OUTPUT_DIR / str(seed) / other_variant
         / LEVEL_DIRECTORIES[CURRENT_LEVEL]
         / audit_path.name
     )
@@ -596,7 +602,7 @@ def save_and_compare_target_ids(
         raise ValueError("La familia no coincide en la auditoría.")
     if other_data.get("nivel") != CURRENT_LEVEL:
         raise ValueError("El nivel no coincide en la auditoría.")
-    if other_data.get("semilla") != RANDOM_SEED:
+    if other_data.get("semilla") != seed:
         raise ValueError("Las semillas no coinciden entre variantes.")
 
     train_match = set(target_ids_train) == set(other_data["target_ids_train"])
@@ -706,7 +712,7 @@ def save_importance(family, regressors, landmark_ids):
 
 def train_and_evaluate(
     family, preparation_module, include_aws, level,
-    country_to_region, aliases, expected_regions, city_mapping
+    country_to_region, aliases, expected_regions, city_mapping, seed=RANDOM_SEED
 ):
     print(f"\n{'=' * 62}")
     print(f"MODELO JERÁRQUICO: {family} | NIVEL {level}")
@@ -715,7 +721,7 @@ def train_and_evaluate(
     data = preparation_module.preparar_experimento(
         family,
         train_ratio=0.80,
-        seed=RANDOM_SEED,
+        seed=seed,
         include_aws=include_aws,
     )
 
@@ -757,7 +763,7 @@ def train_and_evaluate(
             raise ValueError(f"{name} contiene valores no finitos.")
 
     audit_path = save_and_compare_target_ids(
-        family, include_aws, target_ids_train, target_ids_test
+        family, include_aws, target_ids_train, target_ids_test, seed
     )
 
     regions_train, countries_train, cities_train = build_labels(
@@ -776,7 +782,7 @@ def train_and_evaluate(
     )
 
     region_model, country_models, city_models = train_hierarchical_classifiers(
-        X_train, regions_train, countries_train, cities_train, level
+        X_train, regions_train, countries_train, cities_train, level, seed
     )
 
     regions_pred, countries_pred, cities_pred = predict_hierarchy(
@@ -786,7 +792,7 @@ def train_and_evaluate(
     # La regresión se especializa por región real durante train y usa
     # la región predicha durante evaluación, evitando utilizar la etiqueta real.
     regional_regressors = train_regional_regressors(
-        X_train, y_train, regions_train
+        X_train, y_train, regions_train, seed
     )
     y_pred, fallback_count = predict_regional_coordinates(
         X_test, regions_pred, regional_regressors
@@ -811,7 +817,7 @@ def train_and_evaluate(
         "include_aws": bool(include_aws),
         "n_targets_entrenamiento": int(len(X_train)),
         "n_targets_evaluacion": int(len(X_test)),
-        "semilla": RANDOM_SEED,
+        "semilla": seed,
         "regiones_entrenadas": sorted(regional_regressors.keys()),
         "muestras_por_regresor_regional": {
             region: item["n_muestras"]
@@ -822,8 +828,8 @@ def train_and_evaluate(
         "predicciones_con_vector_respaldo": fallback_count,
         "diagnostico_distribucion": diagnostics_paths[0].name,
         "diagnostico_clasificadores": diagnostics_paths[1].name,
-        "hiperparametros_clasificador": CLASSIFIER_PARAMETERS,
-        "hiperparametros_regresor": REGRESSOR_PARAMETERS,
+        "hiperparametros_clasificador": {**CLASSIFIER_PARAMETERS, "random_state": seed},
+        "hiperparametros_regresor": {**REGRESSOR_PARAMETERS, "random_state": seed},
         "fecha_ejecucion_utc": datetime.now(timezone.utc).isoformat(),
     })
 
@@ -846,9 +852,9 @@ def train_and_evaluate(
         "preprocesamiento": {
             "metodo_imputacion": "mediana_por_landmark_calculada_solo_con_entrenamiento"
         },
-        "hiperparametros_clasificador": CLASSIFIER_PARAMETERS,
-        "hiperparametros_regresor": REGRESSOR_PARAMETERS,
-        "semilla": RANDOM_SEED,
+        "hiperparametros_clasificador": {**CLASSIFIER_PARAMETERS, "random_state": seed},
+        "hiperparametros_regresor": {**REGRESSOR_PARAMETERS, "random_state": seed},
+        "semilla": seed,
     }, model_path)
 
     predictions_path = save_predictions(
@@ -918,12 +924,19 @@ def main(argv=None):
         action="store_true",
         help="Incluye los landmarks AWS además de los landmarks RIPE Atlas.",
     )
+    parser.add_argument(
+        "--semilla", type=int, default=RANDOM_SEED,
+        help="Semilla aleatoria de la partición y el entrenamiento.",
+    )
     args = parser.parse_args(argv)
+    seed = args.semilla
+    if not 0 <= seed <= 2**32 - 1:
+        parser.error("La semilla debe estar entre 0 y 2**32 - 1.")
 
     CURRENT_LEVEL = args.nivel
     variant = "con_aws" if args.aws else "sin_aws"
     level_directory = LEVEL_DIRECTORIES[args.nivel]
-    OUTPUT_DIR = BASE_OUTPUT_DIR / variant / level_directory
+    OUTPUT_DIR = BASE_OUTPUT_DIR / str(seed) / variant / level_directory
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     for filename in (
@@ -955,6 +968,7 @@ def main(argv=None):
                     aliases,
                     expected_regions,
                     city_mapping,
+                    seed,
                 )
             )
         except Exception as error:
